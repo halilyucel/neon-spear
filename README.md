@@ -13,13 +13,16 @@ Static HTML, CSS and JavaScript; no build step, dependencies, external fonts, an
 
 Preview with `python3 -m http.server 8080 --bind 127.0.0.1`, then visit `http://127.0.0.1:8080/`. Check all three pages in Turkish and English, language persistence, images, internal links and mobile/tablet/desktop layouts before publishing changes.
 
-## App Store release maintenance / App Store yayın sonrası bakım
+## App Store release / App Store yayını
 
-Uygulama App Store’da yayınlandığında, üç sayfadaki “henüz App Store’da yayınlanmadı” ifadelerini ve “Yakında App Store’da” durumunu Türkçe ve İngilizce olarak güncelle. Yalnızca doğrulanmış gerçek App Store bağlantısını ekle. README içindeki yayın durumunu da güncel tut.
+Neon Spear 1.0.0, 15 Aralık 2026’da App Store’da yayınlandı. iOS 17 veya üzeri yüklü bir iPhone gerekir.
 
-When the app launches on the App Store, update every statement that it is not yet released and the “Coming Soon to the App Store” status across all three pages in both languages. Add only the verified live App Store URL. Keep this README's release status current as well.
+Neon Spear 1.0.0 was released on the App Store on 15 December 2026. Requires an iPhone with iOS 17 or later.
 
-Current app release status: not yet released on the App Store.
+- Türkçe: https://apps.apple.com/tr/app/neon-spear/id6846837645?l=tr
+- English: https://apps.apple.com/tr/app/neon-spear/id6846837645?l=en
+
+Keep release information and verified App Store links aligned across both languages on the product, support and privacy pages.
 
 ## Privacy maintenance
 
